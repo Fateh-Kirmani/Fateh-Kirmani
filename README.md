@@ -30,7 +30,7 @@
 name   : Syed Muhammad Fateh Kirmani
 alias  : Fateh-Kirmani
 degree : BSc Cybersecurity @ FAST-NUCES Pakistan (2022–2026)
-role   : Project Manager @ AmeriCloud Telecom Solutions
+role   : Software Developer @ AmeriCloud Telecom Solutions
 prev   : InfoSec Intern @ Fauji Fertilizer Company (AWS · SIEM · Incident Response)
 focus  : AI × Cybersecurity — threat detection, cloud security, autonomous pentest tooling
 certs  : AWS Cloud Practitioner · AWS Foundations · AWS Web App Builder · ISO/IEC 27001:2022
